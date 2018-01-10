@@ -14,3 +14,10 @@ Um Erfahrungen im Umgang mit DQN zu sammeln, soll der Schwierigkeitsgrad des Sim
 # DQN
 
 Es soll möglich sein, die [DQN-Erweiterungen](https://github.com/fkluger/tnt-battlesnake/wiki/Linksammlung#dqn-erweiterungen) einzeln hinzuzufügen. Damit lassen sich eventuelle Fehler in der Implementierung leichter finden.
+
+Die folgenden Metriken sind eventuell hilfreich beim Debugging des Lernprozesses. Diese können über das [Tensorboard](https://www.tensorflow.org/get_started/summaries_and_tensorboard) visualisiert werden:
+
+* Fehler des Q-Approximation (des DQN)
+* Höhe der Q-Werte des DQN
+* Episodenlänge
+* Rewards pro Episode
