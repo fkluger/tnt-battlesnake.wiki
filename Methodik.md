@@ -2,6 +2,18 @@
 
 Das Training findet im Simulator statt, da das Training mit der echten Battlesnake-Umgebung zu lange dauert.
 
+Der Algorithmus sieht wie folgt aus. Eine `experience` ist hier ein Tupel `(state, action, reward, next_state, terminal)`.
+```
+1. Initialize empty replay memory and random Q-Network.
+2. Perform forward-pass of the current state through the Q-Network.
+3. Either perform a random action or perform the action with the highest computed Q-Value.
+    - This depends on the used exploration strategy (Epsilon-greedy or NoisyNets).
+4. Store experience in replay memory.
+5. Sample one experience from replay memory.
+6. Fit the Q-Network to the experience.
+7. Repeat 2-6 till Q-Network converges.
+```
+
 # Simulator
 Um Erfahrungen im Umgang mit DQN zu sammeln, soll der Schwierigkeitsgrad des Simulators in folgenden Stufen anpassbar sein.
 
