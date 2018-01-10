@@ -20,3 +20,4 @@
 
 * https://github.com/YuriyGuts/snake-ai-reinforcement
 * https://github.com/Silvicek/distributional-dqn/
+* https://github.com/Kaixhin/Rainbow
