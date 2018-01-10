@@ -14,6 +14,7 @@
 
 # Blogs
 
+* DQN: https://jaromiru.com/2016/09/27/lets-make-a-dqn-theory/
 * Distributional Reinforcement Learning: https://flyyufelix.github.io/2017/10/24/distributional-bellman.html
 
 # Projekte
