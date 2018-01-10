@@ -17,7 +17,7 @@ Es soll möglich sein, die [DQN-Erweiterungen](https://github.com/fkluger/tnt-ba
 
 Die folgenden Metriken sind eventuell hilfreich beim Debugging des Lernprozesses. Diese können über das [Tensorboard](https://www.tensorflow.org/get_started/summaries_and_tensorboard) visualisiert werden:
 
-* Fehler des Q-Approximation (des DQN)
+* Fehler der Q-Approximation (des DQN)
 * Höhe der Q-Werte des DQN
 * Episodenlänge
 * Rewards pro Episode
