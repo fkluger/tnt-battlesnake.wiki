@@ -10,6 +10,7 @@
 * Dueling Networks (Dueling DDQN): https://arxiv.org/pdf/1511.06581.pdf
 * Noisy Networks (NoisyNets): https://arxiv.org/pdf/1706.10295.pdf
 * Distributional Reinforcement Learning (Categorical DQN): https://arxiv.org/pdf/1707.06887.pdf, https://arxiv.org/pdf/1710.10044.pdf
+* DQN From Demonstrations: https://arxiv.org/pdf/1704.03732.pdf
 
 # Blogs
 
